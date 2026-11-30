@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Datasets (download separately; see README)
+data/
+
+# Outputs of the scripts
+results/
+*_BayesianOptimization.csv
+scaffold_client_cvs*/
+*.pt
