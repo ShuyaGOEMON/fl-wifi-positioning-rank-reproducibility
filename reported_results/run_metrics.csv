@@ -1,4 +1,4 @@
-dataset,method,seed,in_main_analysis,final_test_rmse_m,auc_val_rmse_m,masd_val_rmse_m,final_test_accuracy_pct,auc_val_accuracy_pct,masd_val_accuracy_pp
+dataset,method,seed,in_main_analysis,final_test_rmse_m,aulc_val_rmse_m,masd_val_rmse_m,final_test_accuracy_pct,aulc_val_accuracy_pct,masd_val_accuracy_pp
 UJIIndoorLoc,FedAvg,2025,True,24.0759089859,28.5846136665,0.334814332148,97.8190022562,90.7529780564,0.141264235546
 UJIIndoorLoc,FedAvg,2125,True,21.349078357,28.0184193612,0.373318206274,97.8691401354,90.2648902821,0.157136621563
 UJIIndoorLoc,FedAvg,2225,True,20.5120454143,27.3775816643,0.361915982563,97.7437954375,89.1056426332,0.181738819888

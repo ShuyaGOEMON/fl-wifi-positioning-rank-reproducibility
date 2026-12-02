@@ -63,7 +63,7 @@ PARTITION_SEED = 0  # Fixed seed for a reproducible partition (independent of th
 TRIAL_TIME = 10  # Number of simulation runs
 OUTPUT_CSV_PATH = Path(__file__).parent.parent.parent / "results" / "FedAvg_main_sah1_AvgMetrics.csv"  # Output path of the per-round mean metrics
 TEST_CSV_PATH = Path(__file__).parent.parent.parent / "results" / "FedAvg_main_sah1_TestSummary.csv"  # Output path of the final test metrics
-ROUND_CSV_PATH = Path(__file__).parent.parent.parent / "results" / "FedAvg_main_sah1_RoundMetrics.csv"  # Per-seed, per-round validation metrics (same format as the UJIIndoorLoc scripts; input of the per-seed AUC and MASD and of the divergence check)
+ROUND_CSV_PATH = Path(__file__).parent.parent.parent / "results" / "FedAvg_main_sah1_RoundMetrics.csv"  # Per-seed, per-round validation metrics (same format as the UJIIndoorLoc scripts; input of the per-seed AULC and MASD and of the divergence check)
 RUN_META_PATH = Path(__file__).parent.parent.parent / "results" / "FedAvg_main_sah1_RunMeta.json"  # Provenance of the run (run ID, SHA-256 of the script and of the output CSV files, hyperparameters, library versions, and hashes of the initial weights of each seed)
 
 # RANDOM_SEED of the current trial (managed as a global variable)

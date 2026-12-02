@@ -69,10 +69,10 @@ One row per run in the main setting: 2 datasets × 7 methods × 10 seeds = 140 r
 | `seed` | Training seed (2025, 2125, ..., 2925) |
 | `in_main_analysis` | `False` for seed 2325 on UJIIndoorLoc, which the main analysis excludes for all seven methods (Section III-E); `True` otherwise (133 rows) |
 | `final_test_rmse_m` | Test RMSE after round 100 [m] |
-| `auc_val_rmse_m` | Mean of the validation RMSE over rounds 1-100 [m] |
+| `aulc_val_rmse_m` | Area under the validation RMSE learning curve (AULC): mean of the validation RMSE over rounds 1-100 [m] |
 | `masd_val_rmse_m` | Mean absolute successive difference of the validation RMSE over rounds 21-100 [m] |
 | `final_test_accuracy_pct` | Test classification accuracy after round 100 [%] |
-| `auc_val_accuracy_pct` | Mean of the validation accuracy over rounds 1-100 [%] |
+| `aulc_val_accuracy_pct` | AULC of the validation accuracy: mean of the validation accuracy over rounds 1-100 [%] |
 | `masd_val_accuracy_pp` | Mean absolute successive difference of the validation accuracy over rounds 21-100 [percentage points] |
 
 The metrics are defined in Sections III-E and III-F of the manuscript. Rerunning the scripts does not reproduce these values exactly, because the runs are not bitwise deterministic.
