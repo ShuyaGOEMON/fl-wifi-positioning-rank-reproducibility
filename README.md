@@ -1,6 +1,6 @@
 # fl-wifi-positioning-rank-reproducibility
 
-Training code and per-run results for the manuscript "Cross-Dataset Reproducibility of Federated Learning Method Rankings in Non-IID Wi-Fi Fingerprint Positioning" (submitted to IEEE Access).
+Training code and per-run results for the manuscript "Comparing Federated Learning Methods for Non-IID Wi-Fi Fingerprint Positioning: Final Error, Convergence, and Stability on Two Datasets" (submitted to IEEE Access).
 
 The code simulates federated learning with [Flower](https://flower.ai/) and PyTorch for seven methods (FedAvg, FedAvgM, FedProx, SCAFFOLD, FedAdagrad, FedAdam, and FedYogi) on two Wi-Fi fingerprint datasets, UJIIndoorLoc and SAH1 of the Tampere campus database.
 
